@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urugendo Project | Online Transport Booking</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    .logo {
+      width: 140px;
+      height: 140px;
+      float:left;
+      margin:40px auto;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      background: white;
+      color: #0f766e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+      animation: spin 8s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(90deg); }
+    }
+
+    .flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .step {
+      background: #0f766e;
+      color: white;
+      padding: 1rem 1.5rem;
+      border-radius: 12px;
+      font-weight: bold;
+      opacity: 0;
+      animation: showStep 5s infinite;
+    }
+    .step:nth-child(1) { animation-delay: 0s; }
+    .step:nth-child(3) { animation-delay: 1s; }
+    .step:nth-child(5) { animation-delay: 2s; }
+    .step:nth-child(7) { animation-delay: 3s; }
+    .step:nth-child(9) { animation-delay: 4s; }
+
+    .arrow {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #0f766e;
+    }
+    .flow-text {
+      text-align: center;
+      margin-top: 1.5rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    @keyframes showStep {
+      0% { opacity: 0; transform: translateY(10px); }
+      20% { opacity: 1; transform: translateY(0); }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    .phone {
+      width: 260px;
+      height: 520px;
+      border: 6px solid #0f766e;
+      border-radius: 30px;
+      margin: 2rem auto;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    .screen {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #14b8a6, #0f766e);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: bold;
+      transform: translateX(100%);
+      animation: slide  12s infinite;
+    }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 6s; }
+    .s3 { animation-delay: 10s; }
+    .s4 { animation-delay: 12s; }
+    .s5 { animation-delay: 14s; }
+
+    @keyframes slide {
+      0% { transform: translateX(100%); }
+      10% { transform: translateX(0); }
+      30% { transform: translateX(0); }
+      40% { transform: translateX(-100%); }
+      100% { transform: translateX(-100%); }
+    }
+      20% { opacity: 1; transform: translateY(0); }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
+    
+      to { transform: rotate(180); }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #0f766e;
+      margin-bottom: 1rem;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #f9fafb;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    footer {
+      background: #0f766e;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      div{
+        text-align:unset;
+        margin-top:auto;
+        ruby-span: none;
+      }
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: white;
+      color: #0f766e;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  
+    .nav {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 50px;
+      background: rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      font-size: 1.3rem;
+    }
+    .controls {
+      text-align: center;
+      margin-top: 1rem;
+    }
+    .controls button, .lang-switch button {
+      margin: 0.3rem;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 20px;
+      background: #0f766e;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .lang-switch {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .screen {
+      transition: opacity 0.5s;
+      opacity: 0;
+    }
+    .screen.active {
+      opacity: 1;
+    }
+  
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header {
+        padding: 2rem 1rem;
+      }
+      .features {
+        grid-template-columns: 1fr;
+      }
+      .phone {
+        width: 220px;
+        height: 440px;
+      }
+      .screen {
+        font-size: 1rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        font-size: 14px;
+      }
+      .logo {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+      }
+      .phone {
+        width: 200px;
+        height: 400px;
+      }
+      .nav {
+        font-size: 1.1rem;
+        height: 45px;
+      }
+      .controls button, .lang-switch button {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+
+  <script>
+    let index = 0;
+    const screens = document.querySelectorAll('.screen');
+    let lang = 'en';
+
+    function show() {
+      screens.forEach((s, i) => {
+        s.classList.toggle('active', i === index);
+        s.textContent = s.dataset[lang];
+      });
+    }
+    function next() {
+      index = (index + 1) % screens.length;
+      show();
+    }
+    function prev() {
+      index = (index - 1 + screens.length) % screens.length;
+      show();
+    }
+    function setLang(l) {
+      lang = l;
+      show();
+    }
+    show();
+  </script>
+</body>
+</html>
+</head>
+<body>
+  <header>
+    <div class="logo"><img  src="https://cdn.vectorstock.com/i/250p/69/01/bus-logo-template-modern-travel-vector-54796901.avif" width="100" height="100"></div>
+    <h1>Urugendo Project</h1>
+    <p>Smart Online Transport Ticket Booking Platform</p>
+    <a href="#about" class="button">Learn More</a>
+  </header>
+
+  <section id="about">
+    <h2>About Urugendo</h2>
+    <p>
+      Urugendo is a web-based application designed to simplify transport ticket booking.
+      Users can easily search routes, compare prices, book tickets online, and manage
+      their travel plans from one platform.
+    </p>
+  </section>
+
+  <section>
+    <h2>Key Features</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Online Ticket Booking</h3>
+        <p>Book transport tickets anytime, anywhere without visiting a station
+          and have an online payment intergration with 
+        </p>
+      </div>
+      <div class="card">
+        <h3>Route & Price Comparison</h3>
+        <p><ul>
+          <li>Compare routes and prices from different transport providers</li>
+        <li> price will depend on the journey</li>
+      <li>every admin will have the map that he or she will locate the bus</li>
+    </ul>
+  </p>
+      </div>
+      <div class="card">
+        <h3>Secure Payments</h3>
+        <p><ul>
+         <li> Safe and reliable online payment integration<li>
+          <li>use your phone number while paying</li>
+          <li>get confiramation sms via email or on your phone</li>
+          <li> QR code scan is available</li>
+         </ul>
+
+        </p>
+      </div>
+      <div class="card">
+        <h3>User Dashboard</h3>
+        <p> <ul>
+          <li>Manage bookings</li> 
+          <li>realtime seat availability</li>select seat<li>view history</li> 
+          <li> receive travel updates</li>
+        <li> seat selection</li>
+      <li>online payment</li>
+    <li>ticket confirmation</li>
+  </ul></p>
+      </div>
+      <div class="screen">
+        <p>select seat</p>
+        <p>book ticket</p>
+        <p>pay online</p>
+        <p>ticket confirmation</p>
+        <p>view or cancel past trips </p>
+        </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technology Stack</h2>
+    <ul>
+      <li>Frontend: HTML, CSS, JavaScript (React planned)</li>
+      <li>Backend: Node.js / Express (planned)</li>
+      <li>Database: MongoDB / PostgreSQL (planned)</li>
+      <li>Hosting: Netlify (Frontend)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How the Urugendo System Works</h2>
+    <div class="flow">
+      <div class="step">Search Route</div>
+      <div class="arrow">➜</div>
+      <div class="step">Choose Transport</div>
+      <div class="arrow">➜</div>
+      <div class="step">Book Ticket</div>
+      <div class="arrow">➜</div>
+      <div class="step">Pay Online</div>
+      <div class="arrow">➜</div>
+      <div class="step">Travel</div>
+    </div>
+    <p class="flow-text">
+      This animation demonstrates how a user interacts with the Urugendo platform
+      from searching a route to completing payment and traveling.
+    </p>
+  </section>
+
+  <section>
+    <h2>Urugendo Mobile App Demo</h2>
+
+    <div class="lang-switch">
+      <button onclick="setLang('en')">EN</button>
+      <button onclick="setLang('rw')">RW</button>
+    </div>
+
+    <div class="phone">
+      <div class="screen active" data-en="Search Route" data-rw="Shakisha Urugendo">Search Route</div>
+      <div class="screen" data-en="Choose Transport" data-rw="Hitamo Imodoka">Choose Transport</div>
+      <div class="screen" data-en="Book Ticket" data-rw="Bika Itike">Book Ticket</div>
+      <div class="screen" data-en="Pay Online" data-rw="Ishyura Kuri Interineti">Pay Online</div>
+      <div class="screen" data-en="Travel" data-rw="Genda">Travel</div>
+
+      <div class="nav">
+        <span>🏠</span>
+        <span>🎫</span>
+        <span>👤</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button onclick="prev()">Back</button>
+      <button onclick="next()">Next</button>
+    </div>
+
+    <p class="flow-text">Interactive demo with navigation bar, language switch, and button-controlled flow.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Urugendo Project. All rights reserved.
+      <p>instagram:<a href="https:www.instagram.com">curry-toxic-45</a></p>
+      <div>contuct us :<p>0788806154</p>
+                    <p>0796053288</p>
+                     <p>0798860869</p>
+                     </div>
+    </p>
+  </footer>
+</body>
+</html>
