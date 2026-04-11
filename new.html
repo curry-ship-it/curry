@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Urugendo | Hirwa Technology</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+:root{--primary:#0f6fff;--accent:#14b8a6;--dark:#0b1020;--light:#f4f7ff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI}
+body{background:var(--light)}
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size: 24px;;
+  padding:15px 8%;background:var(--dark);color:#fff
+}
+header h2{color:#fff}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;padding:60px 8%;gap:40px;align-items:center}
+.typewriter{font-size:1.2rem;min-height:200px}
+
+.section{padding:60px 8%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.box{background:darkcyan;padding:20px;border-radius:12px}
+
+footer{background:var(--dark);color:#fff;padding:50px 8%}
+.footer-grid{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;
+}
+.footer-title{margin-bottom:10px;font-weight:bold}
+.footer-links a{
+  display:block;color:#fff;text-decoration:none;margin:6px 0;opacity:.85
+}
+.footer-links a:hover{opacity:1}
+.social-icons a{
+  margin-right:12px;color:#fff;font-size:22px
+}
+.footer-bottom{
+  margin-top:30px;text-align:center;border-top:1px solid #ffffff33;padding-top:15px
+}
+h2 {
+  margin-bottom: 20px;
+}
+.get {
+  margin-top:190px;
+  margin-right: 590px;
+  font-size:23px;
+  color:white;
+  font-weight:bold;
+  background-color: grey; 
+  border-radius:7px;
+}
+.ter {
+  color:blue;
+  font-weight:bold;
+  font-size:17px;
+   text-shadow:1px 1px #fff;
+}
+li {
+  margin-left:19px;
+  margin-top:10px;
+  color:white;
+  font-weight: bold;;
+}
+.flow-text{
+  font-weight: bold;
+}
+  .flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .step {
+      background: #0f766e;
+      color: white;
+      padding: 1rem 1.5rem;
+      border-radius: 12px;
+      font-weight: bold;
+      opacity: 0;
+      animation: showStep 5s infinite;
+    }
+    .step:nth-child(1) { animation-delay: 0s; }
+    .step:nth-child(3) { animation-delay: 1s; }
+    .step:nth-child(5) { animation-delay: 2s; }
+    .step:nth-child(7) { animation-delay: 3s; }
+    .step:nth-child(9) { animation-delay: 4s; }
+
+    .arrow {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #0f766e;
+    }
+    .flow-text {
+      text-align: center;
+      margin-top: 1.5rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 30px;
+    }
+    @keyframes showStep {
+      0% { opacity: 0; transform: translateY(10px); }
+      20% { opacity: 1; transform: translateY(0); }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
+           40% { opacity: 1; transform: translateY(-20px); }
+      90% { opacity: 1; }
+    }
+
+    
+    .s1 { animation-delay: 10s; }
+    .s2 { animation-delay: 12s; }
+    .s3 { animation-delay: 14s; }
+    .s4 { animation-delay: 16s; }
+    .s5 { animation-delay: 18s; }
+    .s6 { animation-delay: 20s; }
+    .s7 { animation-delay: 22s;}
+
+    @keyframes slide {
+      0% { transform: translateX(100%); }
+      10% { transform: translateX(0); }
+      30% { transform: translateX(0); }
+      40% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+       section{
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+       }
+       .desc {
+  corner-block-start-shape:linear-gradient(to right, violet,indigo,blue,yellow,red);
+  font-size:19px;
+  font-weight:bold;
+}
+.box1 {
+  background:var(--dark);
+  color:white;
+  margin-top:80px;
+  margin-right:30px;
+  border-radius: 7px;
+margin-bottom: 30px;;
+} 
+.box1 li{
+  margin-left:19px;
+  margin-bottom: 18px;
+}
+.box1 p {
+  margin-left:19px;
+  margin-top:12px;  
+}
+@media (max-width:320px){
+  .box1 li {
+  margin-left:19px;
+}
+  .hero{grid-template-columns:1fr;text-align:center}
+  .footer-grid{grid-template-columns:1fr}
+.ter{
+  color:blue;
+  font-weight:bold;
+  font-size:17px;
+ text-shadow: 1px 1px #fff;
+}
+.desc {
+  color:darksalmon;
+  font-size:19px;
+  font-weight:bold;
+}
+.box1 {
+  background:var(--dark);
+  color:white;
+  margin-top:20px;
+  align-items: left;
+  margin-left:20px;
+}
+li {
+  margin-left:10px;
+  margin-top:10px;
+  color:white;
+  font-weight: bold;
+  header{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size: 24px;;
+  padding:15px 8%;background:var(--dark);color:#fff
+}
+header h2{color:#fff}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;padding:60px 8%;gap:40px;align-items:center}
+.typewriter{font-size:1.2rem;min-height:200px}
+
+.section{padding:60px 8%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.box{background:darkcyan;padding:20px;border-radius:12px}
+
+footer{background:var(--dark);color:#fff;padding:50px 8%}
+.footer-grid{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;
+}
+.footer-title{margin-bottom:10px;font-weight:bold}
+.footer-links a{
+  display:block;color:#fff;text-decoration:none;margin:6px 0;opacity:.85
+}
+.footer-links a:hover{opacity:1}
+.social-icons a{
+  margin-right:12px;color:#fff;font-size:22px
+}
+.footer-bottom{
+  margin-top:30px;text-align:center;border-top:1px solid #ffffff33;padding-top:15px
+}
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>Urugendo Smart Transport<br> System In Rwanda<br/> </h2>
+    &nbsp;&nbsp;&nbsp;<input type="submit" value="Learn More "class="get">
+  </div>
+</header>
+   <section id="about">
+    <h2>About Urugendo</h2>
+    <p  class="desc">Urugendo is a complete  web-based smart transport booking platform in Rwanda that is designed to simplify transport ticket booking.
+       It allows users to search routes, receive AI-powered suggestions, choose buses and seats,pay digitally,and get E-tickets(Online tickets) and manage
+        their travel plans instantly.
+    </p>
+  </section>
+<section class="section">
+<h2>Key Features</h2>
+<div class="grid">
+<div class="box"><p class="ter">🚀 Startup-ready transport platform</p>
+  <ul>
+    <li>All transport company ready like Horizon,Ritco,Volcano,international,capital,royal express,Kivu Belte etc...</li>
+      <li>All buses from one company that are available</li>
+        <li>All seats that are available and determine whether seat are booked</li>
+  </ul>
+</div>
+<div class="box"><p class="ter">📱 Real mobile app experience</p>
+  <ul>
+      <li>Will work like all mobile apps</li>
+        <li>User-touches on friendly button</li>
+        <li>No more loading queqs</li>
+          <li>Easy responding to the user</li>
+            <li>Notifications and alert for users indicating the following events</li>
+              <li>Live tracking for drivers and location indicator</li>
+                <li>Shows minutes left to reach to destination</li>
+  </ul>
+</div>
+<div class="box"><p class="ter">🤖 AI-powered route suggestions</p>
+<ul> 
+    <li>AI- that will analyse for the  availabilty of buses</li>
+      <li>QR code that will be easy to be scanned on the admin</li>
+        <li>Will analyse the worker perfomance and give order to the ceo and manager</li>
+          <li>Will answer the question that clients have about the system </li>
+            <li>Advise for the clients however she/he wants to and troubleshooting tips for the system</li>
+</ul>
+</div>
+<div class="box"><p class="ter">🌍 Multi-language support</p>
+<ul>
+    <li>Use of different languages like Kinyarwanda</li>
+      <li>English for foreigners</li>
+        <li>French for other people </li>
+          <li>Will concerns on those with disabillities where they will use screen readers</li>
+</ul>
+</div>
+<div class="box">
+   <p class="ter"><i class="fab fa-route"></i>Route & Price Comparison</p>
+        <p><ul>
+          <li>Compare routes and prices from different transport providers</li>
+        <li> Price will depend on the journey</li>
+      <li>Every admin will have the map that he or she will locate the bus</li>
+    </ul>
+  </div>
+<div class="box"><p class="ter">💳 Digital payment integration</p>
+  <ul>
+      <li>Payment integration via MTN(mobile money)</li>
+        <li>Payment integration via AirTelMoney</li>
+        <li>Payment integration via MasterCards </li>
+             <li> payment integration via debit and credit cards</li>
+  </ul>
+</div>
+<div class="box"><p class="ter">🎯 Ready for users & investors</p>
+  <ul>
+         <li>It is reliable for users/clients</li>
+              <li><strong>Investors are also allowed to invest via contact:📞 +250-788-512-726 and whatsapp: <i class="fab fa-whatsapp"></i>+250-788-806-154 </strong></li>
+                   <li>Download your E-ticket to PDF🖨</li>
+                        <li>Efficiency for all devices</li>
+  </ul>
+</div>
+<div class="box">
+   <p class="ter"> <i class="fab fa-dashboard"></i>User Dashboard</p>
+         <ul>
+          <li>Manage bookings</li> 
+          <li>Realtime seat availability</li>
+         <li>Select seat</li>
+          <li>View history</li> 
+          <li> Receive travel updates</li>
+        <li> Reat selection</li>
+      <li>Online payment</li>
+    <li>Ticket confirmation</li>
+  </ul>
+  </div>
+  </div>
+  </section>
+  <h4 style="margin-left:40px;font-weight: bold;font-size: 24px;">Technology Stack ➡➡➡➡➡</h4>
+  <section class="section">
+  <div class="grid">
+<div class="box1"> 
+<p class="ter">FrontEnd Stack</p>
+<ul><li> React.js or Next.js</li>
+  <li> HTML(hypertext markup language) and CSS</li>
+  <li>JavaScript (React planned),tailwind and bootstrap framework</li>
+    <ul>
+      </div>
+      <div class="box1">
+        <p class="ter">BackEnd Stack </p>
+        <ul>
+          <li>Nodej.s/Express (planned)</li>
+          <li>Python</li>
+          <li>Java and Php Programming</li>
+          <li>C/C++ Programming </li>
+          </ul>
+        </div>
+      <div class="box1">
+        <p class="ter">MObile App </p>
+        <ul>
+          <li> Flutter </li>
+          <li>React Native</li>
+          </ul>
+        </div>
+        <div class="box1">
+          <p class="ter"> DataBase Stack</p>
+          <ul>
+            <li>MangoDB</li>
+            <li>PostgreSQL(planned)</li>
+            <li>My SQL (simple)</li>
+            </ul>
+          </div>
+          <div class="box1">
+            <p class="ter">AI(Artificial intelligence)</p>
+            <ul>
+              <li>Machine learning</li>
+              <li>Python </li>
+              <li>C/C++</li>
+            </ul>
+            </div>
+</div>
+</div>
+</section>
+  <section>
+    <h2>How the Urugendo System Works</h2>
+    <div class="flow">
+      <div class="step">Search Route</div>
+      <div class="arrow">➜</div>
+      <div class="step">Choose Transport</div>
+      <div class="arrow">➜</div>
+      <div class="step">Select Seat</div>
+      <div class="arrow">➜</div>
+      <div class="step">Book Ticket</div>
+      <div class="arrow">➜</div>
+      <div class="step">Pay Online</div>
+      <div class="arrow">➜</div>
+       <div class="step">Ticket Confirmation/Scan QR Code at Boarding</div>
+      <div class="arrow">➜</div>
+      <div class="step">Travel</div>
+    </div>
+    <p class="flow-text">
+      This animation demonstrates how a user interacts with the Urugendo platform
+      from searching a route to completing payment and traveling.
+    </p>
+  </section>
+
+<footer>
+  <div class="footer-grid">
+
+    <div>
+      <div class="footer-title">Contact</div>
+      <p>📞 0788806154</p>
+      <p>📞 0796053288</p>
+      <p>✉️ currytoxic17@gmail.com</p>
+    </div>
+
+    <div>
+      <div class="footer-title">Hirwa_Technology_Group  </div>
+      <div class="social-icons">
+      <span>  <a href="instagram"><i class="fab fa-instagram"> </i></a></span>
+         <span><a href="whatsapp"><i class="fab fa-whatsapp"> </i></a></span>
+         <span><a href="facebook"><i class="fab fa-facebook"> </i></a></span>
+         <span><a href="linkedlin"><i class="fab fa-linkedin"> </i></a></span>
+         <span><a href="tiktok"><i class="fab fa-tiktok"> </i></a></span>
+      </div>
+    </div>
+
+    <div>
+      <div class="footer-title">Quick Links</div>
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">AI Features</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Hirwa_Technology.All rights reserved
+  </div>
+</footer>
+
+<script>
+const content={
+  en:"Urugendo is a complete  web-based smart transport booking platform. It allows users to search routes, receive AI-powered suggestions, choose buses and seats, pay digitally, and get QR tickets instantly.Not only that but also simply their work and manage their time withouth  going to the bus station for purchaisng and browsing th e tickets.",
+  rw:"Urugendo ni urubuga rworohereza abantu kugura amatike y’ingendo, kubona inzira nziza hifashishijwe ubumenyi koranabuhanga,no kwishyura byoroshye. ntabwo ari byo gusa urugendo smart transport ruzabafasha kumenya neza niba imodoka zihari bitangombeye ku jya muri gare ndetse ukaba wa kwikatira itike ubwawe gusa muburyo bwizewe,bworoshye kandi bwihuse.",
+  fr:"Urugendo est une plateforme intelligente de réservation de transport avec suggestions IA et paiement digital rapide."
+};
+
+let lang='en';
+let i=0;
+const el=document.getElementById('type');
+
+function typeText(){
+  el.innerHTML='';
+  i=0;
+  (function t(){
+    if(i<content[lang].length){
+      el.innerHTML+=content[lang][i++];
+      setTimeout(t,110);
+    }
+  })();
+}
+
+function setLang(l){
+  lang=l;
+  typeText();
+}
+
+// auto rotate languages
+setInterval(()=>{
+  lang = lang==='en' ? 'rw' : lang==='rw' ? 'fr' : 'en';
+  typeText();
+}, 80000);
+
+typeText();
+</script>
+
+</body>
+</html>
+
